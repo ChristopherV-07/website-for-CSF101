@@ -1,0 +1,28 @@
+p {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h3{
+    color:rgb(183, 29, 80);
+}
+
+h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:black;
+}
+
+table, th, td {
+  border: 1px solid black;
+}
+
+body{
+  width:50%;
+  background-color:rgb(199, 172, 146);
+  text-align: center;
+  margin: auto;
+}
+
+img{
+  width: auto;
+  max-width: 80%;
+}
